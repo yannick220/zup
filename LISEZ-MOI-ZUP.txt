@@ -1,0 +1,1 @@
+Décompresser toute l’archive. Ouvrir index.html ou publier tous les fichiers sur GitHub Pages. Le script classique game.js évite le blocage des modules en ouverture locale. Audio et WebGL dépendent du navigateur. Les sources originales sont conservées.
